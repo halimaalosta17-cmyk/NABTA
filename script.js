@@ -145,7 +145,7 @@ if (plant === "zamiya") {
 } else if (plant === "sansevieria") {
 
     image.src = "sansevieria.jpg";
-    name.textContent = "نبات جلد النمر";
+    name.textContent = "نبات السانسيفيريا";
     description.textContent = "نبات قوي وسهل العناية، مناسب للمبتدئين.";
     light.textContent = "الإضاءة: يتحمل الإضاءة المنخفضة وغير المباشرة.";
     water.textContent = "الري: اترك التربة تجف جيداً قبل الري.";
@@ -300,7 +300,7 @@ if (plant === "zamiya") {
 } else if (plant === "sansevieria") {
 
     result.innerHTML = `
-        <h3>نقترح عليك نبات جلد النمر 🌿</h3>
+        <h3>نقترح عليك نبات السانسيفيريا 🌿</h3>
         <img src="sansevieria.jpg" width="180">
         <p>نبات قوي وسهل العناية، ويتحمل الإضاءة المنخفضة.</p>
         <button onclick="showDetails('sansevieria')">عرض التفاصيل</button>
@@ -635,7 +635,7 @@ else if (category === "soil") {
                 <h3>تربة عضوية</h3>
                 <p>خليط عضوي مناسب للنباتات المنزلية.</p>
                 <span>18 دينار</span>
-                 <button onclick="addSupplyToCart('خليط عضوي مناسب للنباتات المنزلية', 25)">
+                 <button onclick="addSupplyToCart('تربة عضوية', 18)">
                   أضف إلى السلة 
                 </button>
             </div>
@@ -646,7 +646,7 @@ else if (category === "soil") {
                 <h3>تربة زراعية عادية</h3>
                 <p>للاستخدام اليومي مع النباتات المنزلية .</p>
                 <span>10 دينار</span>
-                 <button onclick="addSupplyToCart('للاستخدام اليومي مع النباتات المنزلية ', 25)">
+                 <button onclick="addSupplyToCart('تربة زراعية عادية', 10)">
                   أضف إلى السلة 
                 </button>
             </div>
@@ -657,7 +657,7 @@ else if (category === "soil") {
                 <h3>تربة الصباريات والعصاريات</h3>
                 <p>تصريفها للماء أسرع , ومناسبة للصبار و الألوفيرا </p>
                 <span>20 دينار</span>
-                 <button onclick="addSupplyToCart(', 25' تصريفها للماء أسرع , ومناسبة للصبار و الألوفيرا )">
+                 <button onclick="addSupplyToCart('تربة الصباريات والعصاريات', 20)">
                   أضف إلى السلة 
                 </button>
             </div>
@@ -680,7 +680,7 @@ container.innerHTML = `
             <h3>بخاخ ماء صغير</h3>
             <p>لترطيب أوراق النباتات.</p>
             <span>10 دينار</span>
-             <button onclick="addSupplyToCart(' لترطيب أوراق النباتات ', 10)">
+             <button onclick="addSupplyToCart('بخاخ ماء صغير', 10)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -691,7 +691,7 @@ container.innerHTML = `
             <h3>إبريق ري</h3>
             <p>لسقي النباتات بسهولة.</p>
             <span>15 دينار</span>
-            <button onclick="addSupplyToCart(' لسقي النباتات بسهولة. ', 15)">
+            <button onclick="addSupplyToCart('إبريق ري', 15)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -702,7 +702,7 @@ container.innerHTML = `
             <h3>مقص تقليم النباتات</h3>
             <p>لتقليم الأغصان والأوراق.</p>
             <span>20 دينار</span>
-            <button onclick="addSupplyToCart(' لتقليم الأغصان والأوراق. ', 20)">
+            <button onclick="addSupplyToCart('مقص تقليم النباتات', 20)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -713,7 +713,7 @@ container.innerHTML = `
             <h3>مجرفة زراعية صغيرة</h3>
             <p>لنقل التربة وزراعة النباتات.</p>
             <span>20 دينار</span>
-            <button onclick="addSupplyToCart(' لنقل التربة وزراعة النباتات ', 20)">
+            <button onclick="addSupplyToCart('مجرفة زراعية صغيرة', 20)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -736,7 +736,7 @@ container.innerHTML = `
             <h3>سماد عضوي</h3>
             <p>يساعد على تحسين جودة التربة.</p>
             <span>15 دينار</span>
-             <button onclick="addSupplyToCart(' يساعد على تحسين جودة التربة.', 15)">
+             <button onclick="addSupplyToCart('سماد عضوي', 15)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -747,7 +747,7 @@ container.innerHTML = `
             <h3>سماد سائل</h3>
             <p>سماد سهل الاستخدام للنباتات.</p>
             <span>20 دينار</span>
-            <button onclick="addSupplyToCart(' سماد سهل الاستخدام للنباتات.', 20)">
+            <button onclick="addSupplyToCart('سماد سائل', 20)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -758,7 +758,7 @@ container.innerHTML = `
             <h3>سماد متوازن</h3>
             <p>يحتوي على عناصر غذائية متنوعة.</p>
             <span>20 دينار</span>
-             <button onclick="addSupplyToCart(' يحتوي على عناصر غذائية متنوعة.', 20)">
+             <button onclick="addSupplyToCart('سماد متوازن', 20)">
                   أضف إلى السلة 
                 </button>
         </div>
@@ -769,7 +769,7 @@ container.innerHTML = `
             <h3>سماد النباتات المزهرة</h3>
             <p>مخصص لدعم نمو النباتات المزهرة.</p>
             <span>25 دينار</span>
-             <button onclick="addSupplyToCart(' مخصص لدعم نمو النباتات المزهرة.', 25)">
+             <button onclick="addSupplyToCart('سماد النباتات المزهرة', 25)">
                   أضف إلى السلة 
                 </button>
         </div>
