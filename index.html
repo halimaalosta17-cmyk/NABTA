@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>NABTA | نبتة</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>NABTA 🌿</h1>
+
+        <nav>
+
+            <a href="index.html">الرئيسية</a>
+
+            <a href="#products">النباتات</a>
+
+            <a href="#finder">اقترح لي نباتاً</a>
+
+            <a href="#care">دليل العناية</a>
+
+            <a href="#supplies">مستلزمات النباتات</a>
+
+            <a href="#favorites-container"> النباتات المفضلة❤️ </a>
+
+            <a href="#cart">سلة المشتريات (<span id="cart-count">0</span>)</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- الواجهة الرئيسية -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span>مرحباً بك في عالم نبتة</span>
+
+                <h2>
+
+                    اجعل منزلك أكثر
+
+                    <br>
+
+                    خضرة وجمالاً
+
+                </h2>
+
+                <p>
+
+                    اكتشف مجموعتنا المميزة من النباتات المنزلية
+
+                    وأضف لمسة من الطبيعة والجمال إلى مساحتك.
+
+                </p>
+
+                <a href="#products" class="btn">
+
+                    اكتشف نباتاتنا
+
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="hero.jpg" alt="نباتات منزلية خضراء">
+
+            </div>
+
+        </section>
+
+        <!-- قسم النباتات -->
+
+        <section id="products">
+
+            <h2>نباتاتنا المميزة</h2>
+
+            <p>اكتشفي مجموعتنا المختارة من النباتات المنزلية</p>
+            <div class="filter-container">
+
+    <!— البحث عن نبات بالاسم —>
+
+    <input
+
+        type="text"
+
+        id="search-input"
+
+        placeholder="ابحث عن نبات..."
+
+    >
+
+    <!— التصفية حسب النوع —>
+
+    <select id="category-filter">
+
+        <option value="all">جميع النباتات</option>
+
+        <option value="easy">نباتات سهلة العناية</option>
+
+        <option value="hanging">نباتات متدلية</option>
+
+        <option value="large">نباتات كبيرة</option>
+
+    </select>
+
+    <!— التصفية حسب السعر —>
+
+    <select id="price-filter">
+
+        <option value="all">جميع الأسعار</option>
+        <option value="20">20 دينار فأقل</option>
+        <option value="25">25 دينار فأقل</option>
+        <option value="30">30 دينار فأقل</option>
+        <option value="35">35 دينار فأقل</option>
+        <option value="40">40 دينار فأقل</option>
+        <option value="45">45 دينار فأقل</option>
+
+
+    </select>
+
+</div>
+            <div class="products-container">
+                <!-- الزاميا -->
+
+                <div class="product-card" data-category="easy">
+                    <img src="zamiya.jpg" alt="نبات الزاميا">
+                    <button class="favorite-btn" onclick="toggleFavorite(this)">   ♡
+                    </button>
+                    <span class="product-badge">الأكثر طلباً</span>
+                    <h3>نبات الزاميا</h3>
+                    <p>نبات أنيق وسهل العناية.</p>
+                    <span class="product-price">35 دينار</span>
+                    <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('zamiya', 1)">★</button>
+        <button onclick="rateProduct('zamiya', 2)">★</button>
+        <button onclick="rateProduct('zamiya', 3)">★</button>
+        <button onclick="rateProduct('zamiya', 4)">★</button>
+        <button onclick="rateProduct('zamiya', 5)">★</button>
+    </span>
+    <small id="rating-count-zamiya">(0 تقييمات)</small>
+</div>
+                    <button class="details-btn" onclick="showDetails('zamiya')">
+                        عرض التفاصيل
+                    </button>
+                    <button class="add-to-cart">
+                        أضف إلى السلة
+                    </button>
+                </div>
+
+                <!-- البوتس -->
+
+                <div class="product-card" data-category="hanging" >
+
+                    <img src="pothos.jpg" alt="نبات البوتس">
+                    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+                    <span class="product-badge">الأكثر طلباً</span>
+                    <h3>نبات البوتس</h3>
+                    <p>يضيف لمسة خضراء جميلة لمنزلك.</p>
+                    <span class="product-price">25 دينار</span>
+                   <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('pothos', 1)">★</button>
+        <button onclick="rateProduct('pothos', 2)">★</button>
+        <button onclick="rateProduct('pothos', 3)">★</button>
+        <button onclick="rateProduct('pothos', 4)">★</button>
+        <button onclick="rateProduct('pothos', 5)">★</button>
+    </span>
+    <small id="rating-count-pothos">(0 تقييمات)</small>
+</div>
+                    <button class="details-btn" onclick="showDetails('pothos')">
+                        عرض التفاصيل
+                    </button>
+                    <button class="add-to-cart">
+
+                        أضف إلى السلة
+
+                    </button>
+
+                </div>
+
+                <!-- السانسيفيريا -->
+
+                <div class="product-card" data-category="easy" >
+                    <img src="sansevieria.jpg" alt="نبات السانسيفيريا">
+                    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+                    <span class="product-badge">الأكثر طلباً</span>
+                    <h3>نبات السانسيفيريا</h3>
+                    <p>نبات يتحمل الظروف المختلفة.</p>
+                    <span class="product-price">30 دينار</span>
+                    <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('sansevieria', 1)">★</button>
+        <button onclick="rateProduct('sansevieria', 2)">★</button>
+        <button onclick="rateProduct('sansevieria', 3)">★</button>
+        <button onclick="rateProduct('sansevieria', 4)">★</button>
+        <button onclick="rateProduct('sansevieria', 5)">★</button>
+    </span>
+    <small id="rating-count-sansevieria">(0 تقييمات)</small>
+</div>
+                    <button class="details-btn" onclick="showDetails('sansevieria')">
+                        عرض التفاصيل
+                    </button>
+                    <button class="add-to-cart">
+                        أضف إلى السلة
+                    </button>
+                </div>
+
+                <!-- المونستيرا -->
+
+               <div class="product-card" data-category="large" >
+                    <img src="monstera.jpg" alt="نبات المونستيرا">
+                    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+                    <span class="product-badge">الأكثر طلباً</span>
+                    <h3>نبات المونستيرا</h3>
+                    <p>أوراق مميزة تضفي جمالاً على المكان.</p>
+                    <span class="product-price">45 دينار</span>
+                    <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('monstera', 1)">★</button>
+        <button onclick="rateProduct('monstera', 2)">★</button>
+        <button onclick="rateProduct('monstera', 3)">★</button>
+        <button onclick="rateProduct('monstera', 4)">★</button>
+        <button onclick="rateProduct('monstera', 5)">★</button>
+    </span>
+    <small id="rating-count-monstera">(0 تقييمات)</small>
+</div>
+                    <button class="details-btn" onclick="showDetails('monstera')">
+                        عرض التفاصيل
+                    </button>
+                    <button class="add-to-cart">
+                        أضف إلى السلة
+                    </button>
+                </div>
+                <!-- زنبق السلام -->
+
+<div class="product-card" data-category="easy" >
+    <img src="peace-lily.jpg" alt="نبات زنبق السلام">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات زنبق السلام</h3>
+    <p>نبات أنيق بأزهار بيضاء جميلة يضفي لمسة هادئة على المنزل.</p>
+    <span class="product-price">40 دينار</span>
+   <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('peaceLily', 1)">★</button>
+        <button onclick="rateProduct('peaceLily', 2)">★</button>
+        <button onclick="rateProduct('peaceLily', 3)">★</button>
+        <button onclick="rateProduct('peaceLily', 4)">★</button>
+        <button onclick="rateProduct('peaceLily', 5)">★</button>
+    </span>
+    <small id="rating-count-peaceLily">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('peaceLily')">
+        عرض التفاصيل
+    </button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+<!-- نبات العنكبوت -->
+
+<div class="product-card" data-category="easy" >
+    <img src="spider-plant.jpg" alt="نبات العنكبوت">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات العنكبوت</h3>
+    <p>نبات منزلي جميل بأوراق طويلة ومتدلية، سهل العناية.</p>
+    <span class="product-price">28 دينار</span>
+    <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('spiderPlant', 1)">★</button>
+        <button onclick="rateProduct('spiderPlant', 2)">★</button>
+        <button onclick="rateProduct('spiderPlant', 3)">★</button>
+        <button onclick="rateProduct('spiderPlant', 4)">★</button>
+        <button onclick="rateProduct('spiderPlant', 5)">★</button>
+    </span>
+    <small id="rating-count-spiderPlant">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('spiderPlant')">
+        عرض التفاصيل
+    </button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+<!-- نبات الألوفيرا -->
+
+<div class="product-card" data-category="easy" >
+    <img src="aloe-vera.jpg" alt="نبات الألوفيرا">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات الألوفيرا</h3>
+    <p>نبات عصاري مميز بأوراقه الخضراء، ويتميز بسهولة العناية.</p>
+    <span class="product-price">20 دينار</span>
+   <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('aloeVera', 1)">★</button>
+        <button onclick="rateProduct('aloeVera', 2)">★</button>
+        <button onclick="rateProduct('aloeVera', 3)">★</button>
+        <button onclick="rateProduct('aloeVera', 4)">★</button>
+        <button onclick="rateProduct('aloeVera', 5)">★</button>
+    </span>
+    <small id="rating-count-aloeVera">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('aloeVera')">
+        عرض التفاصيل
+    </button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+<!-- نبات اليشم -->
+<div class="product-card" data-category="easy" >
+    <img src="jade-plant.jpg" alt="نبات اليشم">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات اليشم</h3>
+    <p>نبات عصاري بأوراق مستديرة ولحمية، يضفي لمسة طبيعية جميلة.</p>
+    <span class="product-price">30 دينار</span>
+   <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('jadePlant', 1)">★</button>
+        <button onclick="rateProduct('jadePlant', 2)">★</button>
+        <button onclick="rateProduct('jadePlant', 3)">★</button>
+        <button onclick="rateProduct('jadePlant', 4)">★</button>
+        <button onclick="rateProduct('jadePlant', 5)">★</button>
+    </span>
+    <small id="rating-count-jadePlant">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('jadePlant')">
+        عرض التفاصيل </button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+<!-- نبات الكالاتيا -->
+
+<div class="product-card" data-category="large">
+    <img src="calathea.jpg" alt="نبات الكالاتيا">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات الكالاتيا</h3>
+    <p>نبات استوائي بأوراق مزخرفة ونقوش جميلة تضيف جمالاً للمكان.</p>
+    <span class="product-price">38 دينار</span>
+    <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('calathea', 1)">★</button>
+        <button onclick="rateProduct('calathea', 2)">★</button>
+        <button onclick="rateProduct('calathea', 3)">★</button>
+        <button onclick="rateProduct('calathea', 4)">★</button>
+        <button onclick="rateProduct('calathea', 5)">★</button>
+    </span>
+    <small id="rating-count-calathea">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('calathea')">
+        عرض التفاصيل</button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+<!-- نبات المطاط -->
+
+<div class="product-card" data-category="large" >
+    <img src="rubber-plant.jpg" alt="نبات المطاط">
+    <button class="favorite-btn" onclick="toggleFavorite(this)">♡</button>
+    <h3>نبات المطاط</h3>
+    <p>نبات أنيق بأوراق كبيرة ولامعة، يناسب الديكورات العصرية.</p>
+    <span class="product-price">45 دينار</span>
+   <div class="product-rating">
+    <span class="stars">
+        <button onclick="rateProduct('rubberPlant', 1)">★</button>
+        <button onclick="rateProduct('rubberPlant', 2)">★</button>
+        <button onclick="rateProduct('rubberPlant', 3)">★</button>
+        <button onclick="rateProduct('rubberPlant', 4)">★</button>
+        <button onclick="rateProduct('rubberPlant', 5)">★</button>
+    </span>
+    <small id="rating-count-rubberPlant">(0 تقييمات)</small>
+</div>
+    <button class="details-btn" onclick="showDetails('rubberPlant')">
+        عرض التفاصيل
+    </button>
+    <button class="add-to-cart">أضف إلى السلة</button>
+</div>
+            </div>
+        </section>
+
+        <!-- نافذة تفاصيل النباتات -->
+
+        <div id="details-modal" class="details-modal">
+
+    <div class="details-content">
+
+        <button class="close-btn" onclick="closeDetails()">×</button>
+
+        <div class="details-image">
+
+            <img id="details-image" src="" alt="صورة النبات">
+
+        </div>
+
+        <div class="details-info">
+
+            <span class="details-badge">نبات منزلي</span>
+
+            <h2 id="details-name"></h2>
+
+            <p id="details-description"></p>
+
+            <div class="plant-info">
+
+                <p id="details-light"></p>
+
+                <p id="details-water"></p>
+
+            </div>
+
+            <h3 id="details-price"></h3>
+
+            <button id="details-add-cart" class="add-to-cart">
+
+                أضف إلى السلة
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <!-- أداة اقتراح النباتات -->
+<section id="finder">
+
+    <h2>اكتشف النبات المناسب لك 🌱</h2>
+
+    <p>أجب عن الأسئلة التالية لنساعدك في اختيار نباتك المثالي.</p>
+
+    <div class="finder-box">
+
+        <label>1. ما مستوى الإضاءة في المكان؟</label>
+
+        <select id="light">
+
+            <option value="">اختر مستوى الإضاءة</option>
+
+            <option value="low">إضاءة منخفضة</option>
+
+            <option value="medium">إضاءة متوسطة</option>
+
+            <option value="high">إضاءة قوية غير مباشرة</option>
+
+        </select>
+
+        <label>2. ما المساحة المتوفرة؟</label>
+
+        <select id="space">
+
+            <option value="">اختر المساحة</option>
+
+            <option value="small">مساحة صغيرة</option>
+
+            <option value="large">مساحة كبيرة</option>
+
+        </select>
+
+        <label>3. ما مستوى العناية الذي تفضله؟</label>
+
+        <select id="care-level">
+
+            <option value="">اختر مستوى العناية</option>
+
+            <option value="easy">عناية قليلة</option>
+
+            <option value="medium">عناية متوسطة</option>
+
+        </select>
+
+        <button onclick="suggestPlant()">اقترح لي نباتاً</button>
+
+        <div id="plant-result"></div>
+
+    </div>
+
+</section>
+
+        <!-- دليل العناية -->
+         <section id="care">
+
+        <h2>دليل العناية بالنباتات 🌿</h2>
+
+<p>تعرف على أهم النصائح للحفاظ على نباتاتك المنزلية.</p>
+
+<div class="care-container">
+
+    <div class="care-card">
+        <h3>💧 الري</h3>
+        <p>احرص على ري النباتات حسب احتياجات كل نوع، وتجنب الإفراط في الماء.</p>
+    </div>
+
+    <div class="care-card">
+        <h3>☀️ الإضاءة</h3>
+        <p>وفر للنبات الإضاءة المناسبة، فبعض النباتات تحتاج إضاءة قوية غير مباشرة.</p>
+    </div>
+
+    <div class="care-card">
+        <h3>🌱 التربة</h3>
+        <p>استخدم تربة مناسبة تساعد على تصريف المياه ووصول الهواء إلى الجذور.</p>
+    </div>
+
+    <div class="care-card">
+        <h3>🍃 تنظيف الأوراق</h3>
+        <p>نظف أوراق النباتات بلطف لإزالة الغبار والمحافظة على مظهرها.</p>
+    </div>
+
+</div>
+         </section>
+         <!-- مستلزمات النباتات -->
+
+<section id="supplies">
+
+    <h2>مستلزمات النباتات 🪴</h2>
+
+    <p>كل ما تحتاجه للعناية بنباتاتك وإضفاء لمسة جميلة على منزلك.</p>
+
+    <div class="supplies-container">
+
+        <button class="supply-category" onclick="showSupplyCategory('pots')">
+
+            🪴
+
+            <h3>الأصص الزراعية</h3>
+
+            <p>أصص بأحجام وأشكال متنوعة</p>
+
+        </button>
+
+        <button class="supply-category" onclick="showSupplyCategory('soil')">
+
+            🌱
+
+            <h3>التربة الزراعية</h3>
+
+            <p>أنواع تربة تناسب نباتاتك</p>
+
+        </button>
+
+        <button class="supply-category" onclick="showSupplyCategory('tools')">
+
+            💧
+
+            <h3>أدوات الري والزراعة</h3>
+
+            <p>أدوات تساعدك في العناية بالنباتات</p>
+
+        </button>
+
+        <button class="supply-category" onclick="showSupplyCategory('fertilizers')">
+
+            🌿
+
+            <h3>الأسمدة</h3>
+
+            <p>مستلزمات تغذية النباتات</p>
+
+        </button>
+
+    </div>
+
+    <div id="supplies-products"></div>
+
+</section>
+ <section id="favorites">
+
+    <h2>نباتاتي المفضلة ❤️</h2>
+
+    <div id="favorites-container">
+
+        لا توجد نباتات في المفضلة حالياً.
+
+    </div>
+
+</section>
+        <!-- سلة المشتريات -->
+
+        <section id="cart">
+
+            <h2>سلة المشتريات 🛒</h2>
+
+            <div id="cart-items">
+
+                <p>سلة المشتريات فارغة حالياً.</p>
+
+            </div>
+
+            <h3>
+
+                المجموع:
+
+                <span id="cart-total">0</span>
+
+                دينار
+
+            </h3>
+            <button onclick="showCheckout()">اتمام الطلب</button>
+
+        </section>
+        <!-- قسم اتمام الطلب -->
+        <section id="checkout" style="display: none;">
+           <h2>إتمام الطلب 🛍️</h2>
+           <form id="checkout-form">
+           <label>الاسم الكامل:</label>
+           <input type="text" id="customer-name" required>
+           <label>رقم الهاتف:</label>
+           <input type="tel" id="customer-phone" required>
+           <label>عنوان التواصل:</label>
+           <textarea id="customer-address" required></textarea>
+           <h3>ملخص الطلب </h3>
+           <div id="checkout-summary"></div>
+           <h3>المجموع:</h3>
+           <span id="checkout-total">0 دينار</span>
+           <button type="submit">تأكيد الطلب</button>
+           </form>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <h2>NABTA 🌿 | نبتة</h2>
+
+            <p>
+
+                أضف لمسة من الطبيعة إلى منزلك،
+
+                واكتشف عالم النباتات المنزلية معنا.
+
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>روابط سريعة</h3>
+
+            <a href="#finder">اكتشف نباتك المناسب</a>
+
+            <a href="#favorites">نباتاتي المفضلة</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NABTA - جميع الحقوق محفوظة.</p>
+
+    </div>
+
+</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

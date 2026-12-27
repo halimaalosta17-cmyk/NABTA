@@ -1,0 +1,1185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f8f8f0;
+    color: #263d2b;
+    direction: rtl;
+}
+header{
+    background-color: #234b35;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    font-size: 30px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+nav a:hover{
+    color: #c8dfb5;
+}
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 8%;
+    background-color: #e8eee3;
+    text-align: right;
+    min-height: 520px;
+    direction: rtl;
+}
+
+.hero-text {
+    width: 100%;
+    max-width: 550px;
+}
+
+.hero-text span {
+    color: #71866c;
+    font-size: 30px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    line-height: 1.6;
+    color: #234b35;
+    margin: 20px 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 2;
+    color: #59665a;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 100%;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(35, 75, 53, 0.15);
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #315c40;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+     background-color: #e88b27;
+}
+section{
+    padding: 50px 20px;
+    text-align: center;
+}
+section h2{
+    margin-bottom: 20px;
+}
+footer{
+    background-color: #234b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media(max-width: 768px)
+{
+    .hero{
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    .hero-text h2{
+        font-size: 32px;
+    }
+    .hero-image img{
+        height: 280px;
+    }
+    header{
+        flex-direction: flex;
+        gap:15px;
+    }
+    nav{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:10px;
+    }
+}
+/* تنسيق قسم النباتات */
+
+#products {
+    padding: 60px 8%;
+    background-color: #f8f8f0;
+    text-align: center;
+}
+
+#products h2 {
+    font-size: 30px;
+    color: #234b35;
+    margin-bottom: 15px;
+}
+
+#products > p {
+    color: #71866c;
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+/* ترتيب البطاقات */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* بطاقة النبات */
+
+.product-card {
+    width: 100%;
+    background-color: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(35, 75, 53, 0.10);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* صورة النبات */
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* اسم النبات */
+
+.product-card h3 {
+    color: #234b35;
+    font-size: 19px;
+    margin: 15px 0 8px;
+}
+
+/* وصف النبات */
+
+.product-card p {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* السعر */
+
+.product-card span {
+    display: block;
+    color: #315c40;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* حركة البطاقة */
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(35, 75, 53, 0.16);
+}
+
+/* الشاشات المتوسطة */
+
+@media (max-width: 900px) {
+    .products-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* الهواتف */
+
+@media (max-width: 550px) {
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+}
+.add-to-cart{
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #315c40;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Tajawal',sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.add-to-cart:hover{
+    background-color: #234b35;
+}
+/* قسم سلة المشتريات */
+
+#cart {
+    padding: 60px 8%;
+    background-color: #e8eee3;
+    text-align: center;
+}
+
+#cart h2 {
+    color: #234b35;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+#cart-items {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#cart h3 {
+    color: #315c40;
+    margin-top: 20px;
+}
+.cart-item {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(35, 75, 53, 0.10);
+}
+
+.cart-item button {
+    background-color: #315c40;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cart-item button:hover {
+    background-color: #1d3928;
+}
+.details-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: transparent;
+    color: #315c40;
+    border: 1px solid #315c40;
+    border-radius: 8px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.details-btn:hover {
+    background-color: #e8eee3;
+}
+.details-modal {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(0, 0, 0, 0.55);
+backdrop-filter: blur(3px);
+justify-content: center;
+align-items: center;
+z-index: 1000;
+padding: 20px;
+}
+
+.details-content {
+background: #fffefa;
+width: 90%;
+max-width: 900px;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+padding: 30px;
+border-radius: 25px;
+position: relative;
+direction: ltr;
+align-items: center;
+}
+
+.details-image img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+border-radius: 18px;
+}
+
+.details-info {
+direction: rtl;
+text-align: right;
+padding: 10px;
+}
+
+.details-badge {
+display: inline-block;
+background: #e8eee3;
+color: #557b50;
+padding: 8px 16px;
+border-radius: 25px;
+font-size: 14px;
+}
+
+.details-info h2 {
+color: #315c40;
+font-size: 27px;
+margin: 25px 0 15px;
+}
+
+.details-info > p {
+color: #718078;
+font-size: 16px;
+line-height: 2;
+}
+
+.plant-info {
+background: #f4f7f0;
+padding: 15px;
+border-radius: 12px;
+margin-top: 20px;
+}
+
+.plant-info p {
+color: #718078;
+line-height: 2;
+margin: 5px 0;
+}
+
+.details-info h3 {
+color: #315c40;
+font-size: 25px;
+margin: 25px 0;
+}
+
+.details-info .add-to-cart {
+width: 100%;
+padding: 15px;
+background: #39794c;
+color: white;
+border: none;
+border-radius: 10px;
+font-family: 'Tajawal', sans-serif;
+font-size: 17px;
+cursor: pointer;
+}
+
+.close-btn {
+position: absolute;
+top: 12px;
+right: 12px;
+background: #e8eee3;
+color: #315c40;
+border: none;
+border-radius: 50%;
+width: 35px;
+height: 35px;
+font-size: 23px;
+cursor: pointer;
+}
+
+@media (max-width: 600px) {
+.details-content {
+grid-template-columns: 1fr;
+max-height: 90vh;
+overflow-y: auto;
+padding: 20px;
+}
+
+.details-image img {
+    height: 220px;
+}
+
+.details-info h2 {
+    font-size: 22px;
+}
+}
+/* قسم اقتراح النباتات */
+#finder {
+    padding: 60px 8%;
+    background-color: #f6f8f3;
+    text-align: center;
+}
+
+#finder h2 {
+    color: #234b35;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#finder > p {
+    color: #718078;
+    margin-bottom: 30px;
+}
+
+.finder-box {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(35, 75, 53, 0.10);
+    text-align: right;
+}
+
+.finder-box label {
+    display: block;
+    color: #315c40;
+    font-weight: bold;
+    margin: 20px 0 10px;
+}
+
+.finder-box select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce5d9;
+    border-radius: 8px;
+    background-color: #fafcf9;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    color: #526457;
+}
+
+.finder-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #315c40;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.finder-box button:hover {
+    
+    background-color: #e88b27;
+    transform: translateY(-2px);
+}
+
+#plant-result {
+    margin-top: 25px;
+    color: #315c40;
+    line-height: 2;
+}
+#plant-result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #f4f7f0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#plant-result img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px auto;
+}
+
+#plant-result h3 {
+    color: #315c40;
+}
+
+#plant-result button {
+    max-width: 250px;
+}
+/* دليل العناية بالنباتات */
+
+#care {
+    padding: 60px 8%;
+    background-color: #f6f8f3;
+    text-align: center;
+}
+
+#care h2 {
+    color: #234b35;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 15px;
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+#care > p {
+    color: #718078;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.care-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.care-card {
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(35, 75, 53, 0.08);
+    text-align: right;
+    transition: 0.3s;
+}
+
+.care-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px rgba(35, 75, 53, 0.13);
+}
+
+.care-card h3 {
+    color: #315c40;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.care-card p {
+    color: #718078;
+    line-height: 2;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .care-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* سلة المشتريات */
+
+#cart {
+    padding: 60px 8%;
+    background-color: #f6f8f3;
+    text-align: center;
+}
+
+#cart h2 {
+    color: #234b35;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#cart-items {
+    max-width: 800px;
+    margin: auto;
+}
+
+.cart-item {
+    background: white;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(35, 75, 53, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cart-item h3 {
+    color: #315c40;
+    margin: 0;
+}
+
+.cart-item p {
+    color: #718078;
+    margin: 5px;
+}
+
+.cart-item button {
+    background: #315c40;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.cart-item button:hover {
+    background: #234b35;
+}
+
+#cart h3 {
+    color: #315c40;
+    margin-top: 25px;
+}
+/* أدوات البحث والتصفية */
+
+.filter-container {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+flex-wrap: wrap;
+max-width: 900px;
+margin: 30px auto;
+}
+
+.filter-container input,
+.filter-container select {
+padding: 13px 18px;
+border: 1px solid #dce5d9;
+border-radius: 10px;
+background-color: white;
+font-family: 'Tajawal', sans-serif;
+font-size: 15px;
+color: #315c40;
+min-width: 200px;
+}
+
+.filter-container input {
+flex: 1;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+outline: none;
+border-color: #315c40;
+}
+
+@media (max-width: 600px) {
+.filter-container {
+flex-direction: column;
+}
+
+.filter-container input,
+.filter-container select {
+    width: 100%;
+}
+}
+/* زر المفضلة */
+
+.favorite-btn {
+    background: white;
+    color: #315c40;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: #e8eee3;
+    transform: scale(1.1);
+}
+/* قسم المفضلة */
+
+#favorites {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #f7f8f3;
+}
+
+#favorites h2 {
+    color: #315c40;
+    margin-bottom: 25px;
+}
+
+#favorites-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.favorite-item {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.favorite-item button {
+    background: #315c40;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.favorite-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+/* تحسين قسم المفضلة */
+
+#favorites {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #f5f7f2;
+}
+
+#favorites h2 {
+    color: #315c40;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+#favorites-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 280px));
+    justify-content: center;
+    gap: 25px;
+}
+
+/* بطاقة النبات المفضل */
+
+.favorite-item {
+    background-color: white;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.favorite-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* صورة النبات */
+
+.favorite-item img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* اسم النبات */
+
+.favorite-item h3 {
+    color: #315c40;
+    font-size: 19px;
+    margin: 15px 0;
+}
+
+/* زر الإزالة */
+
+.favorite-item button {
+    background-color: #315c40;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.favorite-item button:hover {
+    background-color: #a34b4b;
+}
+/* تنسيق التذييل */
+
+.main-footer {
+    background-color: #244b35;
+    color: white;
+    padding: 40px 8% 15px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+}
+
+.footer-brand {
+    max-width: 350px;
+}
+
+.footer-brand h2 {
+    color: #e6c98b;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    line-height: 1.9;
+}
+
+.footer-links h3 {
+    color: #e6c98b;
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-links a:hover {
+    color: #e6c98b;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    padding-top: 15px;
+}
+#care {
+    text-align: center;
+}
+
+#care h2 {
+    text-align: center;
+    width: 100%;
+}
+
+#care > p {
+    text-align: center;
+}
+/* تنسيق قسم مستلزمات النباتات */
+
+#supplies {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#supplies h2 {
+    color: #245c3a;
+    margin-bottom: 15px;
+}
+
+#supplies > p {
+    margin-bottom: 30px;
+}
+
+.supplies-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.supply-category {
+    background-color: #ffffff;
+    border: 1px solid #e2e8dc;
+    border-radius: 15px;
+    padding: 25px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #245c3a;
+    font-family: inherit;
+}
+
+.supply-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: #e99a36;
+}
+
+.supply-category h3 {
+    margin: 12px 0;
+}
+
+.supply-category p {
+    color: #666;
+    font-size: 14px;
+}
+
+#supplies-products {
+    margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+    .supplies-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* تنسيق منتجات المستلزمات */
+
+.supply-product {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.supply-product:hover {
+    transform: translateY(-5px);
+}
+
+.supply-product img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.supply-product h3 {
+    color: #245c3a;
+    margin: 12px 0;
+}
+
+.supply-product span {
+    display: block;
+    color: #e88b27;
+    font-weight: bold;
+    margin-top: 10px;
+}
+/* تنسيق أزرار إضافة المستلزمات إلى السلة */
+
+.supply-product button:not(.favorite-btn) {
+    display: block;
+    width: 100%;
+    background-color: #245c3a;
+    color: white;
+    border: none;
+    padding: 11px ;
+    border-radius: 8px;
+    font-family: 'Tajawal',sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 12px;
+}
+
+.supply-product button:not(.favorite-btn):hover {
+    background-color: #e88b27;
+    transform: translateY(-2px);          
+}
+/* تنسيق تقييم المنتجات */
+
+.product-rating {
+    margin: 10px 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.product-rating span {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.product-rating small {
+    color: #777;
+    font-size: 12px;
+}
+/* النجوم التفاعلية */
+
+.product-rating .stars {
+    display: inline-flex;
+    direction: ltr;
+    gap: 2px;
+}
+
+.product-rating .stars button {
+    background: none;
+    border: none;
+    color: #ccc;
+    font-size: 23px;
+    padding: 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.product-rating .stars button:hover {
+    color: #f5a623;
+    transform: scale(1.15);
+}
+/*تنسيق زر اتمام الطلب*/
+#cart button[onclick="showcheckout()"]{
+    background-color: #245c3a;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+/* تنسيق قسم إتمام الطلب */
+#checkout {
+max-width: 650px;
+margin: 40px auto;
+padding: 30px;
+background-color: #ffffff;
+border-radius: 18px;
+box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+border: 1px solid #e5e5e5;
+}
+
+#checkout h2 {
+text-align: center;
+color: #245c3a;
+margin-bottom: 25px;
+font-size: 28px;
+}
+
+#checkout h3 {
+color: #245c3a;
+margin-top: 25px;
+margin-bottom: 15px;
+}
+
+#checkout-form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+#checkout-form label {
+color: #333333;
+font-weight: bold;
+}
+
+#checkout-form input,
+#checkout-form textarea {
+width: 100%;
+padding: 13px;
+border: 1px solid #cccccc;
+border-radius: 10px;
+font-size: 16px;
+font-family: inherit;
+box-sizing: border-box;
+}
+
+#checkout-form input:focus,
+#checkout-form textarea:focus {
+outline: none;
+border-color: #245c3a;
+box-shadow: 0 0 5px rgba(36, 92, 58, 0.2);
+}
+
+#checkout-form textarea {
+min-height: 100px;
+resize: vertical;
+}
+
+#checkout-summary {
+background-color: #f5f8f4;
+padding: 15px;
+border-radius: 10px;
+line-height: 2;
+}
+
+#checkout-total {
+color: #e88b27;
+font-weight: bold;
+}
+/* تنسيق أزرار إتمام وتأكيد الطلب */
+
+#cart button[onclick="showCheckout()"],
+
+#checkout-form button[type="submit"] {
+
+    background-color: #245c3a;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 35px;
+
+    border-radius: 12px;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    display: block;
+
+    margin: 20px auto;
+
+    min-width: 220px;
+
+    box-shadow: 0 4px 10px rgba(36, 92, 58, 0.15);
+
+}
+
+/* تأثير المرور */
+
+#cart button[onclick="showCheckout()"]:hover,
+
+#checkout-form button[type="submit"]:hover {
+
+    background-color: #e88b27;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 14px rgba(232, 139, 39, 0.25);
+
+}
+/* تنسيق الهاتف */
+@media (max-width: 600px) {
+#checkout {
+margin: 20px 12px;
+padding: 20px;
+}
+
+#checkout h2 {
+    font-size: 23px;
+}
+}
